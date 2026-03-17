@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tareas Escuela</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #e0e0e0;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ffffff;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e1e1e;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.7);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #90caf9;
+    }
+
+    .card p {
+      margin: 10px 0;
+      color: #b0bec5;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #263238;
+      color: #90caf9;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 0.8em;
+      margin-top: 10px;
+    }
+
+    .add-task {
+      background: #212121;
+      border: 2px dashed #424242;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      cursor: pointer;
+      color: #757575;
+    }
+
+    .add-task:hover {
+      background: #2c2c2c;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <h1>📚 Mis Tareas</h1>
+  <div class="grid">
+    <div class="card">
+      <h2>Matemáticas</h2>
+      <p>Resolver ejercicios de álgebra (pág. 45).</p>
+      <span class="tag">Entrega: 20/03</span>
+    </div>
+    <div class="card">
+      <h2>Historia</h2>
+      <p>Preparar exposición sobre la Revolución Francesa.</p>
+      <span class="tag">Entrega: 22/03</span>
+    </div>
+    <div class="card">
+      <h2>Inglés</h2>
+      <p>Redactar ensayo sobre "My Future Plans".</p>
+      <span class="tag">Entrega: 25/03</span>
+    </div>
+    <div class="add-task">
+      ➕ Añadir nueva tarea
+    </div>
+  </div>
+</body>
+</html>
